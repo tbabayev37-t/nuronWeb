@@ -1,0 +1,57 @@
+/* layout/_navigation.scss */
+
+nav {
+  @include flex-between;
+  align-items: center;
+  gap: 32px;
+
+  .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: $light;
+  }
+
+  ul.menu {
+    @include flex(row, flex-start, center);
+    list-style: none;
+    gap: 24px;
+
+    li {
+      a {
+        text-decoration: none;
+        color: $light;
+        font-weight: 500;
+        transition: 0.2s;
+
+        &:hover {
+          color: $secondary;
+        }
+      }
+    }
+  }
+
+  /* Hamburger menu (mobile) */
+  .hamburger {
+    display: none;
+    cursor: pointer;
+
+    span {
+      display: block;
+      width: 28px;
+      height: 3px;
+      background-color: $light;
+      margin: 5px 0;
+      transition: 0.3s;
+    }
+  }
+
+  @include respond(md) {
+    ul.menu {
+      display: none;
+    }
+
+    .hamburger {
+      display: block;
+    }
+  }
+}

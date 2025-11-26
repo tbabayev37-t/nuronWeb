@@ -1,0 +1,44 @@
+/* layout/_footer.scss */
+
+footer {
+  background-color: $dark;
+  color: $light;
+  padding: 40px 0;
+
+  .footer-container {
+    @include container;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+
+    .footer-logo {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      gap: 16px;
+
+      li a {
+        text-decoration: none;
+        color: $light;
+        transition: 0.2s;
+
+        &:hover {
+          color: $secondary;
+        }
+      }
+    }
+  }
+
+  @include respond(md) {
+    .footer-container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  }
+}

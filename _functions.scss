@@ -1,0 +1,52 @@
+/* =========================================================
+   FUNCTIONS — Small utilities for converting values, colors
+   ========================================================= */
+
+/* -----------------------------
+   PX → REM converter
+   ----------------------------- */
+@function rem($px, $base: 16) {
+  @return ($px / $base) * 1rem;
+}
+
+
+/* -----------------------------
+   HEX → RGBA converter
+   ----------------------------- */
+@function rgba($hex, $alpha) {
+  $r: red($hex);
+  $g: green($hex);
+  $b: blue($hex);
+
+  @return rgba($r, $g, $b, $alpha);
+}
+
+
+/* -----------------------------
+   Z-index manager (optional)
+   z-index("header") → value
+   ----------------------------- */
+$z-layers: (
+  "background": 1,
+  "content": 5,
+  "header": 10,
+  "dropdown": 20,
+  "modal": 50,
+  "overlay": 100
+);
+
+@function z($layer) {
+  @return map-get($z-layers, $layer);
+}
+
+
+/* -----------------------------
+   Shade / Tint color generator
+   ----------------------------- */
+@function shade($color, $percent) {
+  @return mix(black, $color, $percent);
+}
+
+@function tint($color, $percent) {
+  @return mix(white, $color, $percent);
+}

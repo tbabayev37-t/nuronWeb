@@ -1,0 +1,33 @@
+// =========================================================
+// MAIN.SCSS - 7+1 Pattern Entry Point
+// =========================================================
+
+// 1. UTILS (Functions, Variables, Mixins)
+@import 'utils/variables';
+@import 'utils/mixins';
+
+// 2. BASE (Reset, Typography, Base styles)
+@import 'base/reset';
+@import 'base/base';
+@import 'base/typography';
+
+// 3. LAYOUT (Header, Nav, Footer, Grid, Container)
+@import 'layout/header';
+@import 'layout/navigation';
+@import 'layout/footer';
+
+// 4. COMPONENTS (Buttons, Cards, Badges)
+@import 'components/buttons';
+@import 'components/cards';
+@import 'components/badges';
+
+// 5. PAGES (Home, specific page styles)
+@import 'pages/home';
+
+// 6. THEMES (Dark/Light modes)
+// @import 'themes/dark';
+// @import 'themes/light';
+
+// 7. VENDORS (Third-party, normalize)
+// @import 'vendors/normalize';
+
