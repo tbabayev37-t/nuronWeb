@@ -1,0 +1,23 @@
+/* layout/_header.scss */
+header {
+  @include container;
+  @include flex-between;
+  padding: 20px 0;
+  background-color: $primary;
+  color: $light;
+
+  nav {
+    @include flex( row, space-between, center );
+    gap: 24px;
+
+    a {
+      color: $light;
+      text-decoration: none;
+      font-weight: 500;
+
+      &:hover {
+        color: $secondary;
+      }
+    }
+  }
+}

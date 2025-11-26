@@ -1,0 +1,55 @@
+// =========================================================
+// BASE - Typography
+// =========================================================
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  margin-bottom: $spacing-md;
+}
+
+h1 {
+  font-size: $font-size-3xl;
+  
+  @include respond-md {
+    font-size: $font-size-2xl;
+  }
+  
+  @include respond-sm {
+    font-size: $font-size-xl;
+  }
+}
+
+h2 {
+  font-size: $font-size-2xl;
+  
+  @include respond-md {
+    font-size: $font-size-xl;
+  }
+}
+
+h3 {
+  font-size: $font-size-xl;
+  
+  @include respond-md {
+    font-size: $font-size-lg;
+  }
+}
+
+h4 {
+  font-size: $font-size-lg;
+}
+
+p {
+  margin-bottom: $spacing-md;
+  color: $color-text-gray;
+  line-height: 1.8;
+}
+
+small {
+  font-size: $font-size-sm;
+}
+
+strong {
+  font-weight: $font-weight-bold;
+}

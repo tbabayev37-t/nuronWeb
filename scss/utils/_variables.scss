@@ -1,0 +1,67 @@
+// =========================================================
+// VARIABLES - 7+1 Pattern
+// Colors, Typography, Spacing, Breakpoints
+// =========================================================
+
+// Colors
+$color-bg-dark: #0a1029;
+$color-bg-darker: #050d1a;
+$color-text-light: #ffffff;
+$color-text-gray: #b0b0b0;
+$color-text-muted: #7a7a7a;
+$color-primary: #7c3aed;
+$color-secondary: #06b6d4;
+$color-danger: #ef4444;
+$color-success: #10b981;
+$color-card-bg: #1a1f3a;
+$color-card-border: #2d3354;
+
+// Typography
+$font-primary: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-size-base: 16px;
+$font-size-sm: 14px;
+$font-size-lg: 18px;
+$font-size-xl: 24px;
+$font-size-2xl: 32px;
+$font-size-3xl: 48px;
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+$spacing-3xl: 64px;
+
+// Breakpoints
+$breakpoint-sm: 480px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+
+// Container
+$container-max-width: 1200px;
+$container-padding: $spacing-lg;
+
+// Border Radius
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+$border-radius-full: 9999px;
+
+// Shadows
+$shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 6px 16px rgba(0, 0, 0, 0.2);
+$shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.3);
+$shadow-glow: 0 0 20px rgba(124, 58, 237, 0.3);
+
+// Transitions
+$transition-fast: 150ms ease-in-out;
+$transition-base: 300ms ease-in-out;
+$transition-slow: 500ms ease-in-out;
